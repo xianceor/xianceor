@@ -14,8 +14,6 @@
 
 -  How to reach me **mayanksensie@gmail.com**
 
--  Fun fact **I own major skills in Mechanical Engineering.**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/mayanksensie" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mayanksensie" height="30" width="40" /></a>
